@@ -1,7 +1,7 @@
 # Продуктовый анализ и оценка A/B-теста обучающего онбординга (SollmaFin) | Fintech Onboarding Product Audit & A/B Test
 
 ### 🔗 Просмотр тетрадки / View Notebook
-👉 [`sollmafin_onboarding_ab_test.ipynb`](./sollmafin_onboarding_ab_test.ipynb)
+👉 [`sollmafin_onboarding_ab_test.ipynb`](sollmafin-fintech-ab-test.ipynb)
 
 ---
 
